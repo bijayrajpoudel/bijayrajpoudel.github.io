@@ -100,8 +100,8 @@ section{padding-block:5rem}
 .work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
 .card{background:var(--bg);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
 .card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-.card .media{background:linear-gradient(160deg,#1d2a63,#0b1030);display:grid;place-items:center;padding:1.6rem;height:400px}
-.card .media img{max-height:100%;width:auto;border-radius:12px}
+.card .media{background:linear-gradient(160deg,#1d2a63,#0b1030);display:grid;place-items:center;padding:1.6rem;height:400px;overflow:hidden}
+.card .media img{height:100%;width:auto;max-width:100%;min-height:0;object-fit:contain;border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.35)}
 .card .media video{height:100%;width:auto;aspect-ratio:9/16;border-radius:14px;background:#000;object-fit:cover}
 .card .body{padding:1.5rem;display:grid;gap:.75rem;flex:1;align-content:start}
 .chips{display:flex;flex-wrap:wrap;gap:.4rem}
